@@ -34,7 +34,8 @@ Discord.js heavily relies on promises, if you are new to the topic here are some
 - [javascript.info](https://javascript.info/async-await)
 _ _
 ### Popular bot frameworks:
--  [Sapphire](https://sapphirejs.dev)
+- [Sapphire](https://sapphirejs.dev)
+- [seedcord](https://seedcord.org)
 _ _
 ### Popular modules:
 - [Canvas](https://www.npmjs.com/package/canvas) (image processing)
