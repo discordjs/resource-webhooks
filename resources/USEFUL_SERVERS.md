@@ -15,6 +15,12 @@ _ _
 > https://discord.gg/sapphiredev
 
 _ _
+### seedcord Support
+> seedcord is a TypeScript framework for gateway and http Discord bots, typed end to end.
+> Join the official support server for seedcord!
+> https://discord.gg/DzFxY58WXf
+
+_ _
 ### Discord API:
 > Discord API is still the place to go if you need general API help, need support for another library, or just want to chill in a 10000+ member server that's all about coding. Mostly. 
 > https://discord.gg/discord-api
